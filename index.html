@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fake Store API</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <h1>Fake Store API</h1>
+        <p>Explore our latest products</p>
+    </header>
+
+    <main class="main-container">
+
+        <!-- Loading State -->
+        <div id="loading" class="state-message">
+            <div class="loader"></div>
+            <p>Loading products...</p>
+        </div>
+
+        <!-- Error State -->
+        <div id="error" class="error-message" hidden>
+            <span class="error-icon">⚠️</span>
+            <p id="error-text">
+                Something went wrong. Please try again!
+            </p>
+        </div>
+
+        <!-- Products -->
+        <div id="product-container" class="product-grid" hidden>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
